@@ -1,0 +1,7 @@
+citro2d-oxide is a Rust rewrite of citro2d.
+
+Upstream: https://github.com/devkitPro/citro2d
+Based on commit: 147b02aae021da61b1f620446ad2892ecc45411e
+
+This is an altered version and not the original software. The upstream
+license and copyright notices apply and are kept in LICENSE.

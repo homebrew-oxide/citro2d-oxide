@@ -1,0 +1,2 @@
+[alias]
+build-3ds = "build --target armv6k-nintendo-3ds -Zbuild-std=core,alloc -Zbuild-std-features=compiler-builtins-mem"
