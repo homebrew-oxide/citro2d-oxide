@@ -114,6 +114,7 @@ impl<'a> Canvas<'a> {
             ColorOperand::OneMinusSourceAlpha,
         ]);
         fade.function(Channels::RGB, CombinerFunction::Interpolate);
+        fade.color(renderer.fade.0);
         *recorder.stage(5) = fade;
 
         // Objects with the same depth cover each other in the order of the calls.

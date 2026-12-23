@@ -585,6 +585,19 @@ fn other_programs_need_new_settings() {
 }
 
 #[test]
+fn fade_applies_to_other_draw_calls() {
+    let mut scene = Scene::started();
+    let mut canvas = scene.renderer.begin(&mut scene.recorder).unwrap();
+    canvas.set_fade(Color(0x8040_2010));
+    canvas.prepare().unwrap();
+    let prepared = *canvas.recorder().unwrap().stage(5);
+    canvas
+        .draw_rectangle([0.0; 2], [1.0; 2], 0.0, Color::WHITE)
+        .unwrap();
+    assert_eq!(*canvas.recorder().unwrap().stage(5), prepared);
+}
+
+#[test]
 fn sheets_have_a_transparent_border() {
     let [Image { texture, area }, _] = images();
     let file = TextureFile {
