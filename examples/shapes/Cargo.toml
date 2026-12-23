@@ -1,0 +1,11 @@
+[package]
+name = "shapes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+citro2d.workspace = true
+citro3d.workspace = true
+ctru = { workspace = true, features = ["panic-handler"] }

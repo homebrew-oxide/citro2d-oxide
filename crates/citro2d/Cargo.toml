@@ -1,0 +1,13 @@
+[package]
+name = "citro2d"
+description = "2D graphics for the 3DS GPU"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+citro3d.workspace = true
+ctru.workspace = true
+libm.workspace = true
