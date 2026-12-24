@@ -65,7 +65,8 @@ pub enum TintMode {
 #[doc(alias = "C2D_Tint")]
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub struct Tint {
-    /// The alpha value applies to the image even if `blend` is 0.
+    /// The alpha value applies to the image even if `blend` is 0, except in the modes that add or
+    /// subtract, which keep that of the image.
     pub color: Color,
     /// How much of the tinted color to take, from 0 to 1.
     pub blend: f32,
