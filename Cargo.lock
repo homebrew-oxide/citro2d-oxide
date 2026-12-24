@@ -44,7 +44,7 @@ dependencies = [
 [[package]]
 name = "citro3d"
 version = "0.1.0"
-source = "git+https://github.com/homebrew-oxide/citro3d-oxide#d45f12ebb052371fb2b116bf75437dad708e9058"
+source = "git+https://github.com/homebrew-oxide/citro3d-oxide#f2f98072828685ff4766a4c669dea722c6d759c4"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -57,7 +57,7 @@ dependencies = [
 [[package]]
 name = "citro3d-math"
 version = "0.1.0"
-source = "git+https://github.com/homebrew-oxide/citro3d-oxide#d45f12ebb052371fb2b116bf75437dad708e9058"
+source = "git+https://github.com/homebrew-oxide/citro3d-oxide#f2f98072828685ff4766a4c669dea722c6d759c4"
 dependencies = [
  "bytemuck",
  "libm",
@@ -66,7 +66,7 @@ dependencies = [
 [[package]]
 name = "ctru"
 version = "0.1.0"
-source = "git+https://github.com/homebrew-oxide/libctru-oxide#008667fda463cb46618a0d3e32449e139e7468fe"
+source = "git+https://github.com/homebrew-oxide/libctru-oxide#2fbf359eed08bd0901553f0321ccd170d910caa8"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -81,7 +81,7 @@ dependencies = [
 [[package]]
 name = "ctru-gpu"
 version = "0.1.0"
-source = "git+https://github.com/homebrew-oxide/libctru-oxide#008667fda463cb46618a0d3e32449e139e7468fe"
+source = "git+https://github.com/homebrew-oxide/libctru-oxide#2fbf359eed08bd0901553f0321ccd170d910caa8"
 dependencies = [
  "bitflags",
 ]
@@ -89,7 +89,7 @@ dependencies = [
 [[package]]
 name = "ctru-ipc"
 version = "0.1.0"
-source = "git+https://github.com/homebrew-oxide/libctru-oxide#008667fda463cb46618a0d3e32449e139e7468fe"
+source = "git+https://github.com/homebrew-oxide/libctru-oxide#2fbf359eed08bd0901553f0321ccd170d910caa8"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -98,7 +98,7 @@ dependencies = [
 [[package]]
 name = "ctru-services"
 version = "0.1.0"
-source = "git+https://github.com/homebrew-oxide/libctru-oxide#008667fda463cb46618a0d3e32449e139e7468fe"
+source = "git+https://github.com/homebrew-oxide/libctru-oxide#2fbf359eed08bd0901553f0321ccd170d910caa8"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -109,7 +109,7 @@ dependencies = [
 [[package]]
 name = "ctru-sys"
 version = "0.1.0"
-source = "git+https://github.com/homebrew-oxide/libctru-oxide#008667fda463cb46618a0d3e32449e139e7468fe"
+source = "git+https://github.com/homebrew-oxide/libctru-oxide#2fbf359eed08bd0901553f0321ccd170d910caa8"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -121,7 +121,7 @@ dependencies = [
 [[package]]
 name = "ctru-util"
 version = "0.1.0"
-source = "git+https://github.com/homebrew-oxide/libctru-oxide#008667fda463cb46618a0d3e32449e139e7468fe"
+source = "git+https://github.com/homebrew-oxide/libctru-oxide#2fbf359eed08bd0901553f0321ccd170d910caa8"
 
 [[package]]
 name = "features"
