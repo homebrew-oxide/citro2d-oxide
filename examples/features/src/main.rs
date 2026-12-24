@@ -181,7 +181,7 @@ fn run() -> Result<(), Box<dyn core::error::Error>> {
     }
     text::loaded(&mut bench, &mut report)?;
     text::system(&mut bench, &mut report, &system)?;
-    screens::check(&mut bench, &mut report, gfx)?;
+    screens::check(&mut bench, &mut report, gfx.top, gfx.bottom)?;
 
     if report.failed == 0 {
         ctru::eprintln!("features: ok");

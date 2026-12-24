@@ -6,7 +6,7 @@ use alloc::vec::Vec;
 
 use citro2d::{Color, create_screen_target};
 use citro3d::{FrameFlags, Output, RenderTarget};
-use ctru::gfx::{Gfx, ScreenId, Side};
+use ctru::gfx::{Screen, ScreenId, Side};
 use ctru::gpu::gx::ListFlags;
 
 use crate::{Bench, Report};
@@ -74,10 +74,15 @@ fn compare(
     report.line(name, got == expected, &format!("{got:02X?}"));
 }
 
-pub fn check(bench: &mut Bench, report: &mut Report, gfx: Gfx) -> citro3d::Result {
+pub fn check(
+    bench: &mut Bench,
+    report: &mut Report,
+    top: Screen,
+    bottom: Screen,
+) -> citro3d::Result {
     let context = &mut bench.context;
-    context.attach_screen(gfx.top);
-    context.attach_screen(gfx.bottom);
+    context.attach_screen(top);
+    context.attach_screen(bottom);
     // The CPU must not have any of the framebuffer in its cache that the GPU writes.
     for id in [ScreenId::Top, ScreenId::Bottom] {
         let mut screen = context.screen(id).expect("the screen is attached");
