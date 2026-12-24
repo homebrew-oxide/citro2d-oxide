@@ -17,7 +17,7 @@ citro2d-oxide is a 2D graphics library for the Nintendo 3DS, a Rust rewrite of [
 | Text | `Text`, `Font`: system, region and BCFNT fonts, alignment and word wrap |
 | Scene | Depth order, views (move, rotate, scale, shear), screen fade |
 | Screens | Top and bottom, stereoscopic 3D and wide mode |
-| Mixing with 3D | `Canvas::recorder` for your own [citro3d-oxide](https://github.com/DevYukine/citro3d-oxide) draw calls |
+| Mixing with 3D | `Canvas::recorder` for your own [citro3d-oxide](https://github.com/homebrew-oxide/citro3d-oxide) draw calls |
 
 The crate has no `unsafe` code.
 
@@ -73,7 +73,7 @@ The tests run on your computer and need no console. The [features example](examp
 ## Built with
 
 - **Rust** nightly for the `armv6k-nintendo-3ds` target.
-- [citro3d-oxide](https://github.com/DevYukine/citro3d-oxide) for drawing and [libctru-oxide](https://github.com/DevYukine/libctru-oxide) for the system.
+- [citro3d-oxide](https://github.com/homebrew-oxide/citro3d-oxide) for drawing and [libctru-oxide](https://github.com/homebrew-oxide/libctru-oxide) for the system.
 
 ## Contributing
 

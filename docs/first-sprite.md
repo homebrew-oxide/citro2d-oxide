@@ -1,6 +1,6 @@
 # First sprite
 
-This guide shows your own image on the top screen and moves it with the Circle Pad. It assumes that you can [build and run a program](https://github.com/DevYukine/libctru-oxide/blob/main/docs/getting-started.md).
+This guide shows your own image on the top screen and moves it with the Circle Pad. It assumes that you can [build and run a program](https://github.com/homebrew-oxide/libctru-oxide/blob/main/docs/getting-started.md).
 
 ## Set up the project
 
