@@ -68,7 +68,7 @@ The library is tested in the Azahar emulator and has not run on a real console. 
 cargo test
 ```
 
-The tests run on your computer and need no console.
+The tests run on your computer and need no console. The [features example](examples/features/src/main.rs) draws on a console or in an emulator, reads the pixels back and ends with `features: ok`.
 
 ## Built with
 

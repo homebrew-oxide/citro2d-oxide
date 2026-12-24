@@ -1,0 +1,17 @@
+[package]
+name = "features"
+description = "Draws with many features of the library and checks the pixels"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "features"
+test = false
+bench = false
+
+[dependencies]
+citro2d.workspace = true
+citro3d.workspace = true
+ctru = { workspace = true, features = ["panic-handler"] }

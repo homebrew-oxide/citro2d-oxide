@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["crates/citro2d", "examples/shapes"]
+members = ["crates/citro2d", "examples/shapes", "examples/features"]
 
 [workspace.package]
 version = "0.1.0"
