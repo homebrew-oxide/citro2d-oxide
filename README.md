@@ -26,23 +26,34 @@ The crate has no `unsafe` code.
 You need:
 
 - [rustup](https://rustup.rs/). It reads `rust-toolchain.toml` and installs the nightly toolchain.
-- `3dsxtool` from the devkitPro package `3dstools`, and `tex3ds` for your own images.
+- `3dsxtool` from [3dstools-oxide](https://github.com/homebrew-oxide/3dstools-oxide), and `tex3ds` from [tex3ds-oxide](https://github.com/homebrew-oxide/tex3ds-oxide) for your own images. devkitPro is not needed.
 
-The crates are not on crates.io. Dependencies are paths, so these have to lie next to each other:
-
-```text
-work/
-  libctru-oxide/
-  citro3d-oxide/
-  citro2d-oxide/
-  my-app/
+```sh
+# 3dsxtool and tex3ds, into ~/.cargo/bin
+cargo install --locked --git https://github.com/homebrew-oxide/3dstools-oxide tools3ds
+cargo install --locked --git https://github.com/homebrew-oxide/tex3ds-oxide tex3ds
 ```
+
+The crates are not on crates.io. A program takes them from GitHub:
+
+```toml
+[dependencies]
+citro2d = { git = "https://github.com/homebrew-oxide/citro2d-oxide" }
+citro3d = { git = "https://github.com/homebrew-oxide/citro3d-oxide" }
+ctru = { git = "https://github.com/homebrew-oxide/libctru-oxide" }
+```
+
+Write them without a branch or revision, so that Cargo builds one copy of each.
 
 ## Quick start
 
-Build the [shapes example](examples/shapes/src/main.rs) in `citro2d-oxide`:
+Build the [shapes example](examples/shapes/src/main.rs):
 
 ```sh
+# Get the library with its examples
+git clone https://github.com/homebrew-oxide/citro2d-oxide
+cd citro2d-oxide
+
 # Build the example
 cargo build-3ds --release -p shapes
 
@@ -69,6 +80,8 @@ cargo test
 ```
 
 The tests run on your computer and need no console. The [features example](examples/features/src/main.rs) draws on a console or in an emulator, reads the pixels back and ends with `features: ok`.
+
+To build against local checkouts of libctru-oxide and citro3d-oxide, pass `cargo --config <file>` with a `[patch."https://github.com/homebrew-oxide/<name>"]` table for each that names the paths of its crates, and do not commit the resulting `Cargo.lock`.
 
 ## Built with
 

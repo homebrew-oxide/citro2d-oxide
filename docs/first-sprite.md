@@ -4,20 +4,21 @@ This guide shows your own image on the top screen and moves it with the Circle P
 
 ## Set up the project
 
-Create a project as in that guide, next to the three libraries, with these dependencies:
+Create a project as in that guide, with these dependencies:
 
 ```toml
 [dependencies]
-citro2d = { path = "../citro2d-oxide/crates/citro2d" }
-citro3d = { path = "../citro3d-oxide/crates/citro3d" }
-ctru = { path = "../libctru-oxide/crates/ctru" }
+citro2d = { git = "https://github.com/homebrew-oxide/citro2d-oxide" }
+citro3d = { git = "https://github.com/homebrew-oxide/citro3d-oxide" }
+ctru = { git = "https://github.com/homebrew-oxide/libctru-oxide" }
 ```
 
 ## Convert the image
 
-The GPU reads textures in its own layout. Put a PNG at `gfx/ball.png`, for example 32 by 32 pixels with transparency, and convert it:
+The GPU reads textures in its own layout. Put a PNG at `gfx/ball.png`, for example 32 by 32 pixels with transparency, and convert it with `tex3ds` from [tex3ds-oxide](https://github.com/homebrew-oxide/tex3ds-oxide):
 
 ```sh
+cargo install --locked --git https://github.com/homebrew-oxide/tex3ds-oxide tex3ds
 tex3ds --atlas -f rgba8888 -z auto -o src/sprites.t3x gfx/ball.png
 ```
 
